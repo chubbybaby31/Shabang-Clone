@@ -1,0 +1,8 @@
+query,expected_track,offset_seconds,condition
+queries/amber_clean.wav,amber,6.500,Exact crop
+queries/amber_noisy_10db.wav,amber,6.500,White noise at +10 dB SNR
+queries/amber_noisy_0db.wav,amber,6.500,White noise at 0 dB SNR
+queries/cobalt_band_limited.wav,cobalt,9.137,"380–2200 Hz band-pass, downsampling, coarse quantization"
+queries/jade_band_limited_noisy.wav,jade,12.413,"Band-pass and coarse quantization, with added +5 dB SNR white noise"
+queries/outside_catalog.wav,NO_MATCH,,Different track outside the reference catalog
+queries/noise_only.wav,NO_MATCH,,White noise with no music
